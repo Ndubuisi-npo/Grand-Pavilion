@@ -3,7 +3,8 @@ import { Clock, MapPin, Navigation, Phone } from 'lucide-react'
 
 import { Reveal, SectionHeading } from './Reveal'
 
-export function Location() {
+export function Location({ number }: { number: string }) {
+  const telNumber = number.replace(/[^\d+]/g, '')
   return (
     <section id="location" className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28">
       <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
@@ -18,7 +19,7 @@ export function Location() {
                 Monday to Saturday, 9am – 6pm. Sundays after 2pm by appointment.
               </Row>
               <Row icon={Phone} label="Events office">
-                <a href="tel:+2348091234567" className="hover:text-wine-700">0809 123 4567</a> ·{' '}
+                <a href={`tel:${telNumber}`} className="hover:text-wine-700">{number}</a> ·{' '}
                 <a href="mailto:events@grandpavilion.ng" className="hover:text-wine-700">events@grandpavilion.ng</a>
               </Row>
             </dl>

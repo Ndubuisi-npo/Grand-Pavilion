@@ -40,11 +40,11 @@ export default function Home(props: Props) {
             onSubmit={props.onEnquire}
           />
           <Gallery initialFilter={galleryFilter} onTour={() => setTourOpen(true)} />
-          <Vendors />
+          <Vendors number={whatsappNumber} />
           <Testimonials />
-          <Location />
+          <Location number={whatsappNumber} />
         </main>
-        <Footer />
+        <Footer onTour={() => setTourOpen(true)} />
         {showWhatsApp && <WhatsAppButton number={whatsappNumber} />}
         <VirtualTour open={tourOpen} onClose={() => setTourOpen(false)} />
       </div>
@@ -56,7 +56,7 @@ export const args = {
   enquiryState: 'default',
   galleryFilter: 'All',
   showWhatsApp: true,
-  whatsappNumber: '2348091234567',
+  whatsappNumber: '+234 800 000 0000',
 }
 
 export const argTypes = {

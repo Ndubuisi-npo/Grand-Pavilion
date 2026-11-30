@@ -1,14 +1,17 @@
 import React, { useState } from 'react'
-import { Phone } from 'lucide-react'
+import { MessageCircle, Phone } from 'lucide-react'
 
 import { VENDORS } from './data'
 import { Reveal, SectionHeading } from './Reveal'
 
 type Tab = keyof typeof VENDORS
 
-export function Vendors() {
+export function Vendors({ number }: { number: string }) {
   const tabs = Object.keys(VENDORS) as Tab[]
   const [tab, setTab] = useState<Tab>('Caterers')
+  const whatsappNumber = number.replace(/\D/g, '')
+  const telNumber = number.replace(/[^\d+]/g, '')
+  const message = encodeURIComponent('Hello Grand Pavilion, I would like to contact one of your preferred vendors.')
 
   return (
     <section id="vendors" className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28">
@@ -45,11 +48,20 @@ export function Vendors() {
                 <div className="flex items-center gap-5 text-sm">
                   <span className="hidden text-xs text-ink-soft sm:inline">{v.since}</span>
                   <a
-                    href={`tel:${v.phone.replace(/\s/g, '')}`}
+                    href={`tel:${telNumber}`}
                     className="inline-flex items-center gap-1.5 font-medium whitespace-nowrap text-wine-700 hover:text-wine-900"
                   >
                     <Phone className="size-3.5" />
-                    {v.phone}
+                    Call
+                  </a>
+                  <a
+                    href={`https://wa.me/${whatsappNumber}?text=${message}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 font-medium whitespace-nowrap text-wine-700 hover:text-wine-900"
+                  >
+                    <MessageCircle className="size-3.5" />
+                    Chat
                   </a>
                 </div>
               </Reveal>

@@ -185,21 +185,21 @@ export const GALLERY: GalleryItem[] = [
 
 export const VENDORS = {
   Caterers: [
-    { name: 'Mama Put Royale', note: 'Jollof, pounded yam & native soups for 1,000+', since: 'Partner since 2017', phone: '0803 412 7781' },
-    { name: 'Arewa Grills & Suya', note: 'Live suya, kilishi and asun stations', since: 'Partner since 2019', phone: '0806 220 9013' },
-    { name: 'Lush Plate Continental', note: 'Plated continental and small chops', since: 'Partner since 2020', phone: '0812 555 3402' },
-    { name: 'Ofe Owerri Kitchen', note: 'Igbo traditional menus and palm wine bar', since: 'Partner since 2021', phone: '0705 118 4420' },
+    { name: 'Mama Put Royale', note: 'Jollof, pounded yam & native soups for 1,000+', since: 'Partner since 2017' },
+    { name: 'Arewa Grills & Suya', note: 'Live suya, kilishi and asun stations', since: 'Partner since 2019' },
+    { name: 'Lush Plate Continental', note: 'Plated continental and small chops', since: 'Partner since 2020' },
+    { name: 'Ofe Owerri Kitchen', note: 'Igbo traditional menus and palm wine bar', since: 'Partner since 2021' },
   ],
   Decorators: [
-    { name: 'Zuri Decor & Events', note: 'Luxury florals and bridal stages', since: 'Partner since 2016', phone: '0809 774 1120' },
-    { name: 'Golden Touch Interiors', note: 'Draping, ceiling treatments and lighting', since: 'Partner since 2018', phone: '0803 990 2245' },
-    { name: 'Bloom by Hauwa', note: 'Fresh florals, imported and local', since: 'Partner since 2022', phone: '0814 302 7765' },
+    { name: 'Zuri Decor & Events', note: 'Luxury florals and bridal stages', since: 'Partner since 2016' },
+    { name: 'Golden Touch Interiors', note: 'Draping, ceiling treatments and lighting', since: 'Partner since 2018' },
+    { name: 'Bloom by Hauwa', note: 'Fresh florals, imported and local', since: 'Partner since 2022' },
   ],
   'DJs & MCs': [
-    { name: 'DJ Spinall-Abj', note: 'Afrobeats, highlife and amapiano', since: 'Partner since 2018', phone: '0802 667 1190' },
-    { name: 'MC Kenny Blaq Jnr', note: 'Bilingual MC for weddings and galas', since: 'Partner since 2019', phone: '0817 448 3002' },
-    { name: 'Sound Republic Live Band', note: '12-piece live band, juju to gospel', since: 'Partner since 2017', phone: '0806 113 5547' },
-    { name: 'DJ Neptune Events', note: 'Corporate parties and concerts', since: 'Partner since 2021', phone: '0909 201 8834' },
+    { name: 'DJ Spinall-Abj', note: 'Afrobeats, highlife and amapiano', since: 'Partner since 2018' },
+    { name: 'MC Kenny Blaq Jnr', note: 'Bilingual MC for weddings and galas', since: 'Partner since 2019' },
+    { name: 'Sound Republic Live Band', note: '12-piece live band, juju to gospel', since: 'Partner since 2017' },
+    { name: 'DJ Neptune Events', note: 'Corporate parties and concerts', since: 'Partner since 2021' },
   ],
 }
 

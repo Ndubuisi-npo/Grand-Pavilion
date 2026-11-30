@@ -3,9 +3,10 @@ import { motion } from 'framer-motion'
 
 export function WhatsAppButton({ number }: { number: string }) {
   const text = encodeURIComponent('Hello Grand Pavilion, I would like to check a date for my event.')
+  const whatsappNumber = number.replace(/\D/g, '')
   return (
     <motion.a
-      href={`https://wa.me/${number}?text=${text}`}
+      href={`https://wa.me/${whatsappNumber}?text=${text}`}
       target="_blank"
       rel="noreferrer"
       aria-label="Chat with us on WhatsApp"
