@@ -56,7 +56,7 @@ export const args = {
   enquiryState: 'default',
   galleryFilter: 'All',
   showWhatsApp: true,
-  whatsappNumber: '+234 800 000 0000',
+  whatsappNumber: '+234 9110124673',
 }
 
 export const argTypes = {
